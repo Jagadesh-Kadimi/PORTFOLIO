@@ -42,7 +42,7 @@ const profile = {
   initials: 'JK',
   email: 'jagadesh.kadimi4@gmail.com',
   phone: '+91 6303555014',
-  linkedin: 'https://linkedin.com/in/jagadesh-kadimi',
+  linkedin: 'https://www.linkedin.com/in/jagadeshkadimi/',
   github: 'https://github.com/Jagadesh-Kadimi',
   leetcode: 'https://leetcode.com/u/M8C0jAXokm/',
   resume: '/Jagadesh_Kadimi_Resume.pdf',
